@@ -50,8 +50,8 @@ National Family Health Survey (NFHS), Government of India
 ## Setup
 
 ```bash
-git clone https://github.com/yourusername/momentum-of-agency.git
-cd momentum-of-agency
+git clone https://github.com/anshaashaikh/nfhs-womens-empowerment.git
+   cd nfhs-womens-empowerment
 pip install -r requirements.txt
 streamlit run app.py
 ```
